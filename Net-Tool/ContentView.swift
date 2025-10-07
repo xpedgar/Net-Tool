@@ -1,24 +1,27 @@
 //
-//  ContentView.swift
-//  Net-Tool
-//
-//  Created by Edgar Alarcón on 26/09/2025.
+// ContentView_refactored.swift
 //
 
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        NavigationView {
+            List {
+                NavigationLink("Ping", destination: PingView())
+                NavigationLink("Traceroute", destination: TracerouteView())
+                NavigationLink("Port Check", destination: PortCheckView())
+                NavigationLink("Whois", destination: WhoisView())
+                NavigationLink("Network Details", destination: NetworkDetailsView())
+            }
+            .navigationTitle("Net Tools")
+            Text("Selecciona una herramienta").foregroundStyle(.secondary)
         }
-        .padding()
     }
 }
 
-#Preview {
-    ContentView()
+struct ContentView_Previews: PreviewProvider {
+    static var previews: some View {
+        ContentView()
+    }
 }

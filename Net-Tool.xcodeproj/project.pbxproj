@@ -7,12 +7,25 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		6DF658F22E8703F300279FBC /* Net-Tool.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Net-Tool.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6DF658F22E8703F300279FBC /* IP Sentry.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "IP Sentry.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6DFDF61E2E8CAC5800EE7020 /* Exceptions for "Net-Tool" folder in "IP Sentry" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 6DF658F12E8703F300279FBC /* IP Sentry */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		6DF658F42E8703F300279FBC /* Net-Tool */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6DFDF61E2E8CAC5800EE7020 /* Exceptions for "Net-Tool" folder in "IP Sentry" target */,
+			);
 			path = "Net-Tool";
 			sourceTree = "<group>";
 		};
@@ -40,7 +53,7 @@
 		6DF658F32E8703F300279FBC /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				6DF658F22E8703F300279FBC /* Net-Tool.app */,
+				6DF658F22E8703F300279FBC /* IP Sentry.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +61,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		6DF658F12E8703F300279FBC /* Net-Tool */ = {
+		6DF658F12E8703F300279FBC /* IP Sentry */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 6DF658FD2E8703F400279FBC /* Build configuration list for PBXNativeTarget "Net-Tool" */;
+			buildConfigurationList = 6DF658FD2E8703F400279FBC /* Build configuration list for PBXNativeTarget "IP Sentry" */;
 			buildPhases = (
 				6DF658EE2E8703F300279FBC /* Sources */,
 				6DF658EF2E8703F300279FBC /* Frameworks */,
@@ -63,11 +76,11 @@
 			fileSystemSynchronizedGroups = (
 				6DF658F42E8703F300279FBC /* Net-Tool */,
 			);
-			name = "Net-Tool";
+			name = "IP Sentry";
 			packageProductDependencies = (
 			);
 			productName = "Net-Tool";
-			productReference = 6DF658F22E8703F300279FBC /* Net-Tool.app */;
+			productReference = 6DF658F22E8703F300279FBC /* IP Sentry.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -99,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				6DF658F12E8703F300279FBC /* Net-Tool */,
+				6DF658F12E8703F300279FBC /* IP Sentry */,
 			);
 		};
 /* End PBXProject section */
@@ -251,8 +264,11 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8DL82T6U8R;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Net-Tool/Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -282,8 +298,11 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8DL82T6U8R;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Net-Tool/Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -318,7 +337,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		6DF658FD2E8703F400279FBC /* Build configuration list for PBXNativeTarget "Net-Tool" */ = {
+		6DF658FD2E8703F400279FBC /* Build configuration list for PBXNativeTarget "IP Sentry" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				6DF658FE2E8703F400279FBC /* Debug */,

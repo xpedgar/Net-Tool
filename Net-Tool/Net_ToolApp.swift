@@ -1,8 +1,5 @@
 //
-//  Net_ToolApp.swift
-//  Net-Tool
-//
-//  Created by Edgar Alarcón on 26/09/2025.
+// Net_ToolApp_refactored.swift
 //
 
 import SwiftUI
